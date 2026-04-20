@@ -1,0 +1,30 @@
+.page {
+    max-width: 800px;
+    margin: 40px auto;
+}
+
+.header {
+    text-align: center;
+}
+
+.recipe-list{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center; /* centers horizontally */
+    gap: 2px; /* space between items */
+}
+
+.image-source{
+    display: block;
+    width: 400px;
+    height: auto;
+    padding: 25px;
+    margin: 0px auto;
+    
+}
+
+.recipe-card {
+    text-align: center;
+}
